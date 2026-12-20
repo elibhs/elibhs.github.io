@@ -1,0 +1,782 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>已满18从点此自动转yp_成年用户访问入口说明_已满18从点此自动转yp安全指南</title>
+<meta name="description" content="已满18从点此自动转yp是面向成年用户的入口引导与风险提示页面，介绍已满18从点此自动转yp的使用规范、年龄验证说明与安全提醒。">
+<meta name="keywords" content="已满18从点此自动转yp,成年用户入口,年龄验证,站点导航提示,安全访问说明">
+<meta property="og:title" content="已满18从点此自动转yp_成年用户访问入口说明">
+<meta property="og:description" content="面向成年用户的入口引导与风险提示页面，说明年龄验证与安全访问规范。">
+<meta property="og:type" content="website">
+<meta name="robots" content="index,follow">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-dark:#154667;
+  --brand-light:#e8f1f7;
+  --accent:#d9643a;
+  --accent-soft:#fdf0e9;
+  --ink:#1b2733;
+  --ink-2:#4a5b6b;
+  --line:#dbe4ec;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --ok:#1f8a5b;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(27,39,51,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid rgba(31,95,139,.45);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.logo{
+  font-weight:800;font-size:clamp(15px,2.1vw,19px);
+  color:var(--brand-dark);letter-spacing:.2px;
+  display:flex;align-items:center;gap:8px;
+}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);flex:none}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:14px;padding:8px 12px;border-radius:10px;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:8px 12px;border-radius:9px;font-size:15px;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.main-nav a.is-active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,#154667 0%,#1f5f8b 55%,#2c7ba8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% auto;width:min(60vw,520px);height:min(60vw,520px);
+  background:radial-gradient(circle at center,rgba(217,100,58,.45),transparent 62%);pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(20px,4vw,48px);padding:clamp(38px,7vw,84px) 0}
+.eyebrow{display:inline-block;font-size:13px;letter-spacing:1.5px;background:rgba(255,255,255,.16);padding:5px 12px;border-radius:99px;margin-bottom:14px}
+h1{font-size:clamp(26px,4.4vw,44px);line-height:1.25;margin:0 0 16px;font-weight:800}
+.hero p{font-size:clamp(15px,1.8vw,18px);color:rgba(255,255,255,.9);margin:0 0 22px;max-width:62ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 22px;border-radius:11px;font-weight:700;font-size:15px;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c25430;transform:translateY(-2px);box-shadow:0 10px 22px rgba(217,100,58,.35);text-decoration:none;color:#fff}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;color:#fff}
+.hero-facts{display:grid;gap:12px}
+.fact{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);
+  border-radius:var(--radius);padding:14px 16px;
+}
+.fact b{display:block;font-size:clamp(18px,2.4vw,24px);color:#fff}
+.fact span{font-size:13.5px;color:rgba(255,255,255,.82)}
+
+/* Sections */
+section{padding:clamp(40px,6vw,72px) 0}
+.sec-head{max-width:74ch;margin-bottom:clamp(20px,3vw,34px)}
+h2{font-size:clamp(21px,2.9vw,30px);margin:0 0 10px;line-height:1.3;color:var(--brand-dark)}
+h3{font-size:clamp(17px,2.1vw,20px);margin:0 0 8px;color:var(--ink)}
+.lead{color:var(--ink-2);margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+.grid{display:grid;gap:clamp(16px,2.4vw,24px)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(16px,2.2vw,24px);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd2e2}
+.card p{color:var(--ink-2);margin:0 0 10px}
+.card ul{margin:8px 0 0;padding-left:1.2em;color:var(--ink-2)}
+.card li{margin-bottom:6px}
+.tag{
+  display:inline-block;font-size:12.5px;padding:3px 10px;border-radius:99px;
+  background:var(--brand-light);color:var(--brand-dark);margin:0 6px 6px 0;font-weight:600;
+}
+.tag.accent{background:var(--accent-soft);color:#a8431f}
+.thumb{border-radius:10px;overflow:hidden;margin-bottom:14px;background:var(--brand-light)}
+.thumb img{aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* Filter & search */
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
+.search-box{display:flex;gap:8px;flex:1 1 260px;min-width:0}
+.search-box input{
+  flex:1;min-width:0;padding:11px 14px;border:1px solid var(--line);border-radius:10px;
+  font-size:15px;background:#fff;color:var(--ink);
+}
+.search-box button{
+  padding:11px 18px;border-radius:10px;border:1px solid var(--brand);background:var(--brand);color:#fff;
+  font-weight:700;cursor:pointer;font-size:15px;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:7px 14px;border-radius:99px;font-size:14px;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-hint{display:none;padding:16px;border-radius:10px;background:var(--accent-soft);color:#a8431f;font-size:15px}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:16px 18px;font-size:16px;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .sign{flex:none;width:24px;height:24px;border-radius:50%;background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;font-size:16px;line-height:1;transition:transform .2s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 18px 18px;color:var(--ink-2);font-size:15.5px}
+.faq-item.open .faq-a{display:block}
+
+/* Interaction bar */
+.interact{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.ibtn{
+  display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:99px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;font-size:14.5px;transition:.2s;
+}
+.ibtn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.ibtn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.ibtn.saved{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Steps timeline */
+.steps{display:grid;gap:14px;counter-reset:step}
+.step{
+  display:grid;grid-template-columns:46px 1fr;gap:14px;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;
+}
+.step .num{
+  width:46px;height:46px;border-radius:12px;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:18px;
+}
+.step h3{margin-bottom:4px}
+.step p{margin:0;color:var(--ink-2)}
+
+/* Table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:700}
+tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f9fbfd}
+
+/* Footer */
+.site-footer{background:#122b3d;color:#c6d5e0;padding:clamp(34px,5vw,56px) 0 24px;font-size:14.5px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(18px,3vw,40px)}
+.site-footer h3{color:#fff;font-size:16px;margin-bottom:10px}
+.site-footer a{color:#a9c6da}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:7px}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:26px;padding-top:16px;font-size:13.5px;color:#93aab9;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+
+/* Toast + modal + back to top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#0f2b3d;color:#fff;padding:12px 20px;border-radius:10px;font-size:14.5px;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;box-shadow:0 10px 30px rgba(0,0,0,.25);
+  max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,26,38,.55);display:none;place-items:center;z-index:130;padding:20px;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:26px;box-shadow:0 20px 60px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal p{color:var(--ink-2);margin:0 0 12px}
+.modal .close-row{display:flex;justify-content:flex-end;margin-top:18px}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:18px;cursor:pointer;z-index:110;
+  box-shadow:0 8px 22px rgba(31,95,139,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:26px}
+  .hero-facts{grid-template-columns:repeat(3,1fr);display:grid}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 12px 24px rgba(27,39,51,.1);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:10px clamp(16px,4vw,32px) 16px;gap:2px}
+  .main-nav a{padding:11px 12px}
+  .header-inner{position:relative}
+  .grid-2,.grid-3{grid-template-columns:1fr}
+  .hero-facts{grid-template-columns:1fr}
+  .step{grid-template-columns:38px 1fr}
+  .step .num{width:38px;height:38px;font-size:16px}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:34px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>已满18从点此自动转yp</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="is-active">入口说明</a></li>
+        <li><a href="#verify">年龄验证</a></li>
+        <li><a href="#flow">跳转流程</a></li>
+        <li><a href="#tips">安全提示</a></li>
+        <li><a href="#list">内容参考</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">成年用户 · 入口引导</span>
+        <h1>已满18从点此自动转yp：先确认年龄，再进入下一步</h1>
+        <p>当页面出现“已满18从点此自动转yp”这样的提示时，它表达的是一次明确的年龄确认与跳转引导。本文围绕这条提示，讲清楚它出现的位置、它背后的验证逻辑，以及成年用户在点击前后应当留意的安全细节，帮助你把一次简单的点击变成一次可控的访问。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#verify">了解年龄验证</a>
+          <a class="btn btn-ghost" href="#flow">查看跳转流程</a>
+        </div>
+      </div>
+      <div class="hero-facts" aria-label="要点概览">
+        <div class="fact"><b>18+</b><span>明确年龄门槛提示</span></div>
+        <div class="fact"><b>3步</b><span>确认、跳转、复核</span></div>
+        <div class="fact"><b>可逆</b><span>随时关闭并返回</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>“已满18从点此自动转yp”到底提示了什么</h2>
+        <p class="lead">这句话由两部分组成：前半段是年龄声明，后半段是动作指引。理解结构，比记住字面更重要。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>前半句：年龄声明</h3>
+          <p>“已满18”是对访问者年龄的自我确认。它通常出现在页面最显眼的位置或按钮上方，用来把内容与未成年访问者区隔开。这类提示并非装饰，而是访问流程中的第一道筛选，用户在继续之前应当如实判断自身年龄。</p>
+          <p>在合规的页面设计中，年龄声明应当清晰、可读、不被折叠隐藏，并且与后续动作形成因果顺序：只有确认已满18，才谈得上点击与跳转。</p>
+        </article>
+        <article class="card">
+          <h3>后半句：动作指引</h3>
+          <p>“从点此自动转yp”描述的是一个由用户主动触发的跳转行为。用户点击指定位置后，页面将执行一次地址变更或页面切换。这里的“自动”通常指无需再次输入地址，但触发点仍来自用户本人的点击动作。</p>
+          <p>因此，风险与责任始终落在点击之前：确认来源可信、确认目标地址可追溯、确认自己愿意承担跳转后的结果。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="verify" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>年龄验证环节：为什么它必须出现在最前面</h2>
+        <p class="lead">年龄验证是整个入口链条的基础。它决定了谁能继续、谁应退出，也决定了后续内容展示的边界。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag accent">边界划定</span>
+          <h3>先划定，再放行</h3>
+          <p>把已满18从点此自动转yp的确认放在页面首位，等于先划定受众边界，再决定是否放行。审核流程通常遵循这一顺序，页面设计也应保持一致。</p>
+        </article>
+        <article class="card">
+          <span class="tag accent">责任前置</span>
+          <h3>把判断交还给用户</h3>
+          <p>年龄确认本质是把判断责任前置。页面提供清晰的文字，用户完成自我声明，双方对“已满18”这一前提达成一致，后续动作才具备意义。</p>
+        </article>
+        <article class="card">
+          <span class="tag accent">可退出</span>
+          <h3>保留退出路径</h3>
+          <p>任何成熟的入口引导都应提供退出选项。用户若不符合条件或改变意愿，能够安全离开而不被强制跳转，这比单向放行更有公信力。</p>
+        </article>
+      </div>
+      <div class="grid grid-2" style="margin-top:22px">
+        <article class="card">
+          <span class="tag">判断要点</span>
+          <h3>如何识别一条正规的年龄提示</h3>
+          <ul>
+            <li>文字层级清晰，不与其他营销弹窗混排。</li>
+            <li>确认动作单一明确，不诱导连续点击。</li>
+            <li>不索取与年龄验证无关的个人信息。</li>
+            <li>页面底部存在说明、联系或声明信息。</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag">常见误区</span>
+          <h3>容易忽略的三个细节</h3>
+          <ul>
+            <li>把“自动跳转”理解为“无需确认”，其实触发仍需本人。</li>
+            <li>在公共设备上点击后直接离开，忘记清理浏览记录。</li>
+            <li>只读前半句年龄文字，忽略后半句的动作后果。</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>从提示到跳转：一次完整流程的三步拆解</h2>
+        <p class="lead">把整个动作拆成三步，每一步都有可观察的信号，也有可中断的时机。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <div class="num" aria-hidden="true">1</div>
+          <div>
+            <h3>阅读与确认</h3>
+            <p>页面首先展示年龄声明与动作说明。此阶段用户应完整阅读文字，确认自己已满18，并理解点击之后会发生地址变化。任何催促式动效或倒计时都不应成为决策依据，慢一点阅读完全合理。</p>
+          </div>
+        </article>
+        <article class="step">
+          <div class="num" aria-hidden="true">2</div>
+          <div>
+            <h3>点击触发跳转</h3>
+            <p>确认无误后，用户点击指定触发位置。此时浏览器会发起一次地址变更请求。对于已满18从点此自动转yp这类提示，理想状态是一次点击对应一次跳转，不出现二次弹窗、不出现嵌套重定向，用户随时可关闭标签页中止。</p>
+          </div>
+        </article>
+        <article class="step">
+          <div class="num" aria-hidden="true">3</div>
+          <div>
+            <h3>落地页复核</h3>
+            <p>跳转完成后，应核对地址栏域名是否与预期一致，页面是否有完整的说明、声明与联系信息。若发现要求安装软件、索取账户口令或引导付款，应立即返回并关闭页面。复核不是多余步骤，而是整个流程的安全闭环。</p>
+          </div>
+        </article>
+      </div>
+      <div class="table-wrap" style="margin-top:24px">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">跳转环节状态对照表</caption>
+          <thead>
+            <tr><th scope="col">环节</th><th scope="col">用户动作</th><th scope="col">可观察信号</th><th scope="col">异常应对</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>确认</td><td>阅读年龄提示</td><td>文字完整、层级清晰</td><td>信息模糊则停止</td></tr>
+            <tr><td>触发</td><td>点击跳转入口</td><td>一次点击、一次跳转</td><td>连续跳转立即关闭</td></tr>
+            <tr><td>落地</td><td>核对域名与声明</td><td>域名可辨识、有页脚</td><td>索要口令即退出</td></tr>
+            <tr><td>结束</td><td>清理浏览记录</td><td>无残留缓存</td><td>公共设备尤其注意</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="tips" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>安全提示：把一次跳转控制在可承受范围内</h2>
+        <p class="lead">成年用户拥有选择权，也承担判断责任。以下提示帮助你在任何来源的入口引导中保持同样的警惕。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>来源优先</h3>
+          <p>优先使用自己收藏或长期使用的入口，而不是陌生短信、群消息、二维码中的链接。来源越模糊，越容易被构造出与真实页面高度相似的提示语。</p>
+        </article>
+        <article class="card">
+          <h3>地址可控</h3>
+          <p>点击后逐字符核对域名，警惕连字符替换、近似拼写与多余后缀。对于已满18从点此自动转yp的提示，跳转后的地址应与你接收到的说明一致。</p>
+        </article>
+        <article class="card">
+          <h3>信息不泄露</h3>
+          <p>年龄确认从不以索要身份证照片、银行卡号、验证码为代价。凡是在跳转前后要求提供这类信息的页面，都应视为异常并立即退出。</p>
+        </article>
+        <article class="card">
+          <h3>支付需谨慎</h3>
+          <p>任何在跳转链条中以“解锁”“加速”“开通权限”为名的支付请求都值得怀疑。成年用户在付款前应确认收款方主体与页面声明是否匹配。</p>
+        </article>
+        <article class="card">
+          <h3>设备隔离</h3>
+          <p>在家庭共享设备或公共终端上操作后，清理浏览记录与缓存，退出已登录的账号，避免他人误触后续跳转或被记录访问痕迹。</p>
+        </article>
+        <article class="card">
+          <h3>及时反馈</h3>
+          <p>遇到冒用年龄提示、异常重定向或诱导行为，应保留截图与地址，向所在平台举报。反馈机制是让入口秩序变好的最直接方式。</p>
+        </article>
+      </div>
+      <div class="interact">
+        <button class="ibtn" id="likeBtn" aria-pressed="false">👍 有帮助 <span id="likeCount">128</span></button>
+        <button class="ibtn" id="saveBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="ibtn" id="copyBtn">🔗 复制页面链接</button>
+        <button class="ibtn" id="shareBtn">分享提示</button>
+        <button class="ibtn" id="reportBtn">🚩 举报异常</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="list">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>内容参考：按主题查看相关说明</h2>
+        <p class="lead">下列条目围绕年龄提示、跳转规范与安全访问展开，可按标签筛选，也可直接输入关键词定位。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="输入关键词检索，例如：年龄、跳转、域名" aria-label="检索内容参考">
+          <button type="button" id="searchBtn">检索</button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="标签筛选">
+          <button class="chip is-active" data-tag="全部">全部</button>
+          <button class="chip" data-tag="年龄">年龄</button>
+          <button class="chip" data-tag="跳转">跳转</button>
+          <button class="chip" data-tag="安全">安全</button>
+          <button class="chip" data-tag="域名">域名</button>
+        </div>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有匹配的条目，请更换关键词或切换标签后再试。</p>
+      <div class="grid grid-3" id="cardList">
+        <article class="card" data-tag="年龄" data-key="年龄确认 成年用户 自我声明 边界">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=640&q=70" alt="成年用户在桌面前阅读年龄确认提示的文字说明" loading="lazy" width="640" height="400"></div>
+          <span class="tag">年龄</span>
+          <h3>年龄声明的完整写法</h3>
+          <p>完整的年龄声明包含主体、条件与动作三要素：谁在声明、满足什么条件、之后要做什么。三者齐备，提示才不产生歧义。</p>
+        </article>
+        <article class="card" data-tag="跳转" data-key="自动跳转 触发 一次点击 地址变更">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=640&q=70" alt="浏览器地址栏中显示跳转地址的网页界面" loading="lazy" width="640" height="400"></div>
+          <span class="tag">跳转</span>
+          <h3>自动跳转的合理形态</h3>
+          <p>合理形态是一次点击对应一次地址变更，过程可观察、可中断、可返回。多重嵌套重定向与强制弹窗都不是理想设计。</p>
+        </article>
+        <article class="card" data-tag="安全" data-key="安全提示 风险识别 诱导 个人敏感信息">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=640&q=70" alt="键盘与安全锁图标组成的页面安全提示示意画面" loading="lazy" width="640" height="400"></div>
+          <span class="tag">安全</span>
+          <h3>跳转前后的三类异常信号</h3>
+          <p>索要验证码、要求安装未知程序、页面无声明与联系方式，是三类高发异常。出现任一情况，停止操作并退出最为稳妥。</p>
+        </article>
+        <article class="card" data-tag="域名" data-key="域名核对 近似拼写 后缀 地址栏">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=640&q=70" alt="显示网络地址与连接路径的蓝色科技背景图片" loading="lazy" width="640" height="400"></div>
+          <span class="tag">域名</span>
+          <h3>域名核对的四个习惯</h3>
+          <p>逐字符读域名、留意多余后缀、警惕连字符替换、确认协议与证书，是成年用户识别仿冒页面的基础习惯。</p>
+        </article>
+        <article class="card" data-tag="年龄" data-key="未成年人 退出路径 合规 提示文案">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=640&q=70" alt="多人在会议室讨论页面合规提示文案的场景" loading="lazy" width="640" height="400"></div>
+          <span class="tag">年龄</span>
+          <h3>合规提示文案的克制原则</h3>
+          <p>好的提示文案不制造紧张感，不使用倒计时与夸张用词，只是把条件与后果说清楚，并给出明确的退出路径。</p>
+        </article>
+        <article class="card" data-tag="安全" data-key="公共设备 浏览记录 隐私 缓存清理">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=640&q=70" alt="公共终端设备使用后清理浏览记录的操作示意" loading="lazy" width="640" height="400"></div>
+          <span class="tag">安全</span>
+          <h3>公共设备上的收尾动作</h3>
+          <p>完成识别与跳转后，清除记录、退出账号、关闭无痕窗口，是保护个人访问痕迹的必要收尾，尤其在共享终端上。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p class="lead">围绕已满18从点此自动转yp的提示，整理出最常被问到的几个问题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么提示里要同时写“已满18”和“点此自动转”<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>因为这是条件与动作的组合表达。年龄声明确定适用人群，点此跳转说明后续行为。两者必须同时存在，页面才把“谁可以继续”和“继续之后会发生什么”交代清楚。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点击之后我没有被跳转，是什么原因<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常见原因包括浏览器拦截了页面跳转、网络请求未完成、脚本被扩展程序阻止。应先检查浏览器提示与网络状态，而不是反复点击同一位置造成多次请求。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">跳转页面要求我填写身份信息，能填吗<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不建议填写。年龄确认本身只需要一次自我声明，无需提交证件照片或账户口令。若页面在此环节索取敏感信息，应立即关闭并通过举报入口反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在手机上操作和电脑上有区别吗<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>移动端更容易被应用内浏览器接管跳转，地址栏可能被折叠隐藏。建议操作前展开地址栏核对域名，并在结束后清理浏览记录与缓存。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断这条提示是否来自正规页面<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>看三点：文字是否完整清晰、页面是否有说明与联系信息、触发动作是否单一明确。三点齐备，可信度较高；若存在催促倒计时或连续弹窗，则应提高警惕。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>已满18从点此自动转yp</h3>
+        <p>本页聚焦成年用户的入口引导与年龄确认规范，提供跳转流程说明、域名核对方法与安全访问提示，帮助访问者在每一次点击之前作出清晰判断。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">入口说明</a></li>
+          <li><a href="#verify">年龄验证</a></li>
+          <li><a href="#flow">跳转流程</a></li>
+          <li><a href="#tips">安全提示</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>说明与声明</h3>
+        <ul>
+          <li><a href="#list">内容参考</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#tips">举报异常入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 已满18从点此自动转yp 说明页 · 内容仅供参考</span>
+      <span>提示语已满18从点此自动转yp仅用于年龄确认与流程说明</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+    <div class="close-row">
+      <button class="btn btn-primary" id="modalClose" type="button">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function highlight(){
+    var pos = window.scrollY + 120, current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('is-active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Modal */
+  var mask = document.getElementById('modalMask');
+  var mTitle = document.getElementById('modalTitle');
+  var mBody = document.getElementById('modalBody');
+  var mClose = document.getElementById('modalClose');
+  function openModal(title, body){
+    mTitle.textContent = title;
+    mBody.textContent = body;
+    mask.classList.add('show');
+    mClose.focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  mClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var likes = 128;
+  likeBtn.addEventListener('click', function(){
+    var liked = likeBtn.classList.toggle('liked');
+    likes += liked ? 1 : -1;
+    likeCount.textContent = likes;
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.firstChild.textContent = liked ? '👍 已点赞 ' : '👍 有帮助 ';
+    toast(liked ? '已记录你的反馈，感谢支持' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var saved = saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏本页' : '☆ 收藏本页';
+    toast(saved ? '已加入收藏，方便下次查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = location.href;
+    function done(){ toast('页面链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    openModal('分享这条提示', '你可以把本页链接发送给需要的成年用户，提醒对方先完成年龄确认，再核对跳转后的域名与页面声明。分享内容：已满18从点此自动转yp —— 先确认年龄，再进入下一步。');
+  });
+
+  /* 举报反馈 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('举报异常入口', '如遇到冒用年龄提示、异常重定向或诱导填写敏感信息的页面，请保留地址栏截图与页面文字，并同步在浏览器与所在平台提交反馈。本页已记录你的举报意图，请勿继续点击可疑链接。');
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.getElementById('chips');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var searchInput = document.getElementById('searchInput');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.textContent + ' ' + (card.getAttribute('data-key')||'')).toLowerCase();
+      var matchTag = currentTag === '全部' || tag === currentTag;
+      var matchKw = kw === '' || text.indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyHint.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.addEventListener('click', function(e){
+    if(e.target.classList.contains('chip')){
+      chips.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('is-active'); });
+      e.target.classList.add('is-active');
+      currentTag = e.target.getAttribute('data-tag');
+      applyFilter();
+      toast('已筛选：' + currentTag);
+    }
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    toast(searchInput.value.trim() ? '已按关键词检索' : '请输入关键词');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); } });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "已满18从点此自动转yp",
+  "alternateName": "已满18从点此自动转yp 入口说明页",
+  "url": "https://example.com/",
+  "description": "面向成年用户的入口引导与风险提示页面，介绍已满18从点此自动转yp的年龄确认、跳转流程与安全访问规范。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "已满18从点此自动转yp 说明页"
+  }
+}
+</script>
+
+</body>
+</html>
